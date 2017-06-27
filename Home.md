@@ -6,4 +6,4 @@ The user is asked to enter any `github user name`. Once the user enters the user
 
 Every `html `file has corresponding `js` of the same name. 
 
-_Note: The actual authentication feature using `database `has not been implemented.
+Note: The actual authentication feature using `database `has not been implemented.
